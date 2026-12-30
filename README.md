@@ -16,18 +16,19 @@ skills/dreamirror-media/SKILL.md
 
 Codex `0.178.0-alpha.5` expects the `.codex-plugin/plugin.json` entry point; a root `plugin.json` is intentionally not present because that version rejects it when both manifests exist.
 
-The plugin uses the OpenAI API-key auth mode (`headerScheme: "bearer"`); Codex prompts for the key during connection setup. The key is not in the package.
+The plugin uses Codex's native `bearer_token_env_var` setting and reads the key from `DREAMIRROR_API_KEY`. The key is not in the package.
 
 GitHub marketplace install (Codex CLI):
 
 ```powershell
+$env:DREAMIRROR_API_KEY = "vm_site_your_key"
 codex plugin marketplace add icoolfa/dreamirror-codex-plugin
 codex plugin add dreamirror@dreamirror
 ```
 
 For local development, replace `icoolfa/dreamirror-codex-plugin` with the absolute path to this `codex` directory.
 
-The marketplace is named `dreamirror` and exposes one plugin named `dreamirror`. After installation, restart Codex and start a new conversation. Enter a Dreamirror site API key when prompted.
+The marketplace is named `dreamirror` and exposes one plugin named `dreamirror`. Set `DREAMIRROR_API_KEY` in the environment that launches Codex before you start a session. Codex CLI 0.178 reports `auth_status: bearer_token` for this setup.
 
 For a public marketplace, publish this directory to a public repository and point Codex at the repository marketplace.
 

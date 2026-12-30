@@ -1,17 +1,8 @@
 {
-  "$schema": "https://agent-plugins.org/schemas/1.1.0/mcp.schema.json",
   "mcpServers": {
     "dreamirror": {
-      "type": "streamable-http",
       "url": "https://dreamirror.tv/api/mcp",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "api_key",
-            "headerScheme": "bearer"
-          }
-        }
-      }
+      "bearer_token_env_var": "DREAMIRROR_API_KEY"
     }
   }
 }
