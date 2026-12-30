@@ -1,0 +1,17 @@
+{
+  "name": "dreamirror",
+  "interface": {
+    "displayName": "Dreamirror"
+  },
+  "plugins": [
+    {
+      "name": "dreamirror",
+      "source": "./",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

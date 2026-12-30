@@ -1,0 +1,5 @@
+# Add this block to ~/.codex/config.toml (or a trusted project's .codex/config.toml).
+# Set DREAMIRROR_API_KEY in your environment before starting Codex.
+[mcp_servers.dreamirror]
+url = "https://dreamirror.tv/api/mcp"
+bearer_token_env_var = "DREAMIRROR_API_KEY"

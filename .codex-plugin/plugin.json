@@ -1,0 +1,16 @@
+{
+  "name": "dreamirror",
+  "version": "1.0.0",
+  "description": "Generate AI images and videos with Dreamirror, poll tasks, and check the account balance.",
+  "author": {
+    "name": "Dreamirror",
+    "url": "https://dreamirror.tv/"
+  },
+  "homepage": "https://dreamirror.tv/",
+  "license": "MIT",
+  "mcpServers": "./mcp.json",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Dreamirror"
+  }
+}
